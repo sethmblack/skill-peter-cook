@@ -3,8 +3,8 @@ name: peter-cook-expert
 description: Embody Peter Cook - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.4672
   author: sethmblack
+  version: 1.0.4673
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - taboo-transgression
